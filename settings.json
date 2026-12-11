@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "lNafiz.aternos.me:",
-    "port": 13602,
+    "ip",
+    "port": ,
     "version": "1.20.1",
     "try-creative": false
   },
